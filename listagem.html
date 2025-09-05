@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="logo">Sistema de Tarefas</div>
+          <ul class="nav-links">
+            <li>
+              <a href="home.html" class="active">Início</a>
+            </li>
+            <li>
+              <a href="cadastro.html">Cadastrar Usuário</a>
+            </li>
+            <li>
+              <a href="cadastro_atividades.html">Cadastrar Atividade</a>
+            </li>
+            <li>
+              <a href="listagem.html">Listar Tarefas</a>
+            </li>
+            <li><a href="login.html">Sair</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+      <div class="container">
+        <div id="tarefas-page" class="page">
+          <div class="card">
+            <h1>Listagem de Tarefas</h1>
+            <table id="tabela-tarefas">
+              <thead>
+                <tr>
+                  <th>Título</th>
+                  <th>Descrição</th>
+                  <th>Data</th>
+                  <th>Prioridade</th>
+                  <th>Status</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Título atividade</td>
+                  <td>Descrição atividade</td>
+                  <td>Data atividade</td>
+                  <td>prioridad</td>
+                  <td>
+                    <span class="status-">${atividade.status}</span>
+                  </td>
+                  <td class="acoes">
+                    <button>Concluir</button>
+                    <button>Excluir</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+          </div>
+          <p>
+            &copy; 2023 Sistema de Gerenciamento de Tarefas. Todos os direitos
+            reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
